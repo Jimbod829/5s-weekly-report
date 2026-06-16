@@ -1,0 +1,19 @@
+# Temporary unpack directories
+unpacked*/
+weekly_*/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documents (not source)
+*.docx
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.bmp
